@@ -20,15 +20,25 @@ class Solution:
                 return True
         return False
 
-    # Approach 3: HashSet. A set drops duplicates, so a size mismatch means one existed.
+    # Approach 3: HashSet with early exit (the one taught in the video).
+    # Remember what we have seen; the first repeat means a duplicate.
     # Time O(n), Space O(n)
     def containsDuplicate(self, nums: List[int]) -> bool:
+        seen = set()
+        for n in nums:
+            if n in seen:
+                return True
+            seen.add(n)
+        return False
+
+    # Bonus one-liner: same O(n) / O(n), but always builds the whole set (no early exit).
+    def containsDuplicateOneLiner(self, nums: List[int]) -> bool:
         return len(set(nums)) != len(nums)
 
 
 if __name__ == "__main__":
     s = Solution()
-    for f in (s.containsDuplicateBrute, s.containsDuplicateSort, s.containsDuplicate):
+    for f in (s.containsDuplicateBrute, s.containsDuplicateSort, s.containsDuplicate, s.containsDuplicateOneLiner):
         assert f([1, 2, 3, 1]) is True
         assert f([1, 2, 3, 4]) is False
         assert f([1, 1, 1, 3, 3, 4, 3, 2, 4, 2]) is True
