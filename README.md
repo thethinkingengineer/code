@@ -4,7 +4,7 @@
 
 Code from the channel: DSA, backend, system design, AI and cloud, explained in Hindi/Hinglish.
 
-- YouTube: https://www.youtube.com/@thethinkingengineer
+- YouTube: https://www.youtube.com/@TheThinkingEngineer11
 - Instagram: [@thinkingengineer.in](https://instagram.com/thinkingengineer.in)
 
 ## Videos
