@@ -8,7 +8,8 @@ Return `true` if any value appears at least twice in `nums`.
 |----------|------|-------|
 | Brute force (all pairs) | O(n²) | O(1) |
 | Sort, check neighbours | O(n log n) | O(1) in place |
-| HashSet | O(n) | O(n) |
+| HashSet, loop with early exit | O(n) | O(n) |
+| Bonus: `len(set(nums))` one-liner | O(n) | O(n) |
 
 Code: [contains_duplicate.py](contains_duplicate.py)
 
